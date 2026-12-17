@@ -29,3 +29,4 @@ Layout: `ddlc/<version>/part1`, `part2`. Concatenate in order to rebuild the ori
 | v6 | 2 |
 | v8 | 2 |
 | v9 | 2 |
+| v24 | 2 |
